@@ -82,7 +82,3 @@ net = models.model_pretrained(model='MPNN_CNN_DAVIS')
 
 drugs = [...]    # the 11 SMILES above
 target = "..."   # the target sequence above
-
-## License
-
-Add your license here (for example, MIT).
