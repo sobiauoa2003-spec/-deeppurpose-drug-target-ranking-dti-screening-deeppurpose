@@ -83,18 +83,6 @@ net = models.model_pretrained(model='MPNN_CNN_DAVIS')
 drugs = [...]    # the 11 SMILES above
 target = "..."   # the target sequence above
 
-models.virtual_screening(drugs, target, net, convert_y=True)
-```
-
-`convert_y=True` converts the model's log-scale output back to nM. Adjust the call to match how you ran it.
-
-## Notes and limitations
-
-- The rank 1 score of exactly 0.0000 nM is not physically meaningful. It likely means the model's output was clipped or failed for that compound, so check it before trusting that ranking.
-- Predictions come from a trained model, not from experiment. Use them to prioritise compounds for follow-up, not as measured affinities.
-- Sequence-based prediction does not give a binding pose. For 3D poses, use a docking tool such as [DiffDock](https://github.com/gcorso/DiffDock).
-
-
 ## License
 
 Add your license here (for example, MIT).
